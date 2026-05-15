@@ -1,0 +1,22 @@
+/* Definicion de los estilos CSS */
+body {
+    background-color: black;
+    color: white;
+}
+
+a{
+    color: hotpink;
+}
+
+a:hover{
+    color: yellow;
+}
+
+/* Clases-Selectores recordemos que es con el "." */
+.texto-centrado{
+    text-align: center;
+}
+/* Se les puede especificar a que tipo de etiquetas se le s aplicara seria: p.texto-centrado */
+.titulo{
+    font-size: 200%;
+}
